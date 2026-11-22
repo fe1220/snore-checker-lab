@@ -1,5 +1,5 @@
 {
-  "crawledAt": "2026-11-15T22:20:23.455Z",
+  "crawledAt": "2026-11-22T23:01:20.790Z",
   "hiraVersion": "2026.6",
   "items": [
     {
@@ -50,7 +50,7 @@
       "lng": 129.1660003,
       "sourceUrl": "https://www.resmed.kr/psg-finder/busancoent",
       "region": "부산",
-      "homepage": null,
+      "homepage": "http://www.coenclinic.co.kr/",
       "listed": false,
       "kind": "의원"
     },
@@ -2091,7 +2091,7 @@
       "lng": 126.7930401,
       "sourceUrl": "https://www.resmed.kr/psg-finder/gyeongginhimilsan",
       "region": "경기",
-      "homepage": "http://www.nhimc.or.kr",
+      "homepage": null,
       "listed": false,
       "kind": "종합병원"
     },
@@ -3365,7 +3365,7 @@
       "lat": 37.4573948,
       "lng": 126.6811633,
       "sourceUrl": null,
-      "homepage": null,
+      "homepage": "https://www.ainwh.co.kr/",
       "listed": false,
       "kind": "병원"
     },
@@ -4691,7 +4691,7 @@
       "lat": 37.6351556,
       "lng": 126.8313998,
       "sourceUrl": null,
-      "homepage": null,
+      "homepage": "https://www.isbrain.co.kr",
       "listed": true,
       "kind": "의원"
     },
@@ -8669,7 +8669,7 @@
       "lng": 126.9239058,
       "sourceUrl": "https://www.resmed.kr/psg-finder/seoulboramae",
       "region": "서울",
-      "homepage": "http://www.brmh.org",
+      "homepage": null,
       "listed": false,
       "kind": "종합병원"
     },
